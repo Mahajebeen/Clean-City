@@ -5,3 +5,7 @@
 
 [build.environment]
   NODE_VERSION = "22"
+
+# Runs the Next.js pages on Netlify. Without it every page is "not found".
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
